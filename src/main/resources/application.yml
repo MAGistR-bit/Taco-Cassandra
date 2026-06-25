@@ -1,0 +1,7 @@
+spring:
+  cassandra:
+    schema-action: recreate
+    keyspace-name: tacocloud
+    local-datacenter: datacenter1
+  application:
+    name: taco-cloud-cassandra
